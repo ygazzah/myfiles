@@ -1,0 +1,13 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: my-custom-catalog
+  namespace: openshift-marketplace
+spec:
+  sourceType: grpc
+  image: quay.lab.ocp.com:8443/redhat/redhat-operator-index:v4.18
+  displayName: My Custom Operator Catalog
+  publisher: LinSoft
+  updateStrategy:
+    registryPoll:
+      interval: 30m
